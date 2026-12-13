@@ -1,7 +1,7 @@
 # 오퍼: 인크리징 피부과 신규 환자 검증 리포트
 
 방법은 Offers 렌즈(`../.claude/skills/founder-board/lenses.md`)를 따랐습니다. 공개된 프레임워크를 요약해 적용한 것이고, 저자의 말이 아닙니다.
-읽은 자료는 `idea.md`, `pitch-v1.md`, `panel/results.md`, `competitors.md`, `board.md`입니다.
+읽은 자료는 `idea.md`, `pitch-v1.md`, `panel-v1/results.md`, `competitors.md`, `board.md`입니다.
 
 > **원가 경고.** `founder/numbers.json`이 아직 없습니다(`/founder-cfo`를 돌리지 않음). 그래서 아래 "원가" 점수(1~5)는 **작업량을 보고 매긴 정성 추정**입니다. 보증 비용도 CFO 도구로 계산하지 못했습니다. 가격과 보증을 확정하기 전에 `/founder-cfo`를 먼저 돌려야 합니다.
 
@@ -99,7 +99,7 @@ v1 패널의 반론(P번호)과 경쟁사 조사의 불만(C)에서 가져왔습
 | 피부과 패스 이유 | 믿음 7, 필요 3, 가격 2 | 믿음 5, 가격 2, 습관 2 |
 | 피부과 가격 답변 중앙값 (싸다 / 비싸다 / 안 산다) | 30만 / 70만 / 120만 원 | **50만 / 100만 / 200만 원** |
 
-결과 파일: `panel/results.md`, `panel-v2/results.md`.
+결과 파일: `panel-v1/results.md`, `panel/results.md`.
 
 **줄어든 반론**
 - "또 보고서"(필요): 3명에서 0명으로 줄었습니다. 대행사 보고서를 대조해 준다는 점이 "또 보고서"를 "대행사 보고서를 검증하는 도구"로 바꿨습니다.

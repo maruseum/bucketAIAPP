@@ -1,6 +1,6 @@
 # 브랜드: 인크리징 (피부과 신규 환자 검증 리포트)
 
-근거로 쓴 자료: `idea.md`, `marketing.md`(포지셔닝: 독립 검증 리포트), `competitors.md`, `panel-v2/results.md`.
+근거로 쓴 자료: `idea.md`, `marketing.md`(포지셔닝: 독립 검증 리포트), `competitors.md`, `panel/results.md`.
 
 **출발점이 되는 사실**
 - v2 패널에서 산 원장들은 **"대행사 보고서와 광고비가 실제 신규 환자와 맞는지 숫자로 보고 싶다"** 는 이유로 샀습니다.

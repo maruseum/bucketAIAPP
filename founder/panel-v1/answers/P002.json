@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "경쟁 병원 인스타랑 플레이스 리뷰는 밤에 제가 직접 다 보고 있어서, 리포트 한 장에 월 100만 원 내고 결국 실행은 또 제가 해야 한다면 두어 달 내고 돈만 날릴 것 같습니다.",
+  "objection": "피부과 마케팅을 모르는 곳이 공개 리뷰 긁어서 뻔한 얘기만 정리해 주고, 실제 상담·예약 증가로 이어졌는지는 증명 못 할 것 같다는 점.",
+  "would_change_my_mind": "우리 병원과 주변 경쟁 피부과로 만든 샘플 리포트를 무료로 먼저 받아 보고, 제가 몰랐던 내용이 있으면 약정 없이 한 달 써 볼 의향은 있습니다.",
+  "price_too_cheap": 100000,
+  "price_cheap": 300000,
+  "price_expensive": 700000,
+  "price_too_expensive": 1200000
+}
