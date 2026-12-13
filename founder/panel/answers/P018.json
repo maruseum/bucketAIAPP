@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "월 100만 원 고정비가 또 생기는 건데, 리포트 한 장으로 매출이 오른다는 보장이 없어요. 강남언니 광고비도 버거운데 분석만 해 주고 실행은 별도 견적이면 결국 돈이 두 번 나갑니다.",
+  "objection": "한두 달 써 보고 효과 없으면 200만 원만 날리는 거고, 공개 리뷰 긁어 모은 건 우리 실장도 대충 아는 내용일 것 같아요.",
+  "would_change_my_mind": "첫 달 무료나 효과 없으면 환불해 주는 조건, 그리고 비슷한 강남 피부과에서 실제로 예약이 늘었다는 사례.",
+  "price_too_cheap": 100000,
+  "price_cheap": 300000,
+  "price_expensive": 500000,
+  "price_too_expensive": 1000000
+}
